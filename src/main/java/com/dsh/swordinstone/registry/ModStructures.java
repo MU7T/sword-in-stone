@@ -24,7 +24,7 @@ public final class ModStructures {
 
     public static final DeferredHolder<StructurePieceType, StructurePieceType> SWORD_TOWER_PIECE =
             PIECE_TYPES.register("sword_tower_piece", () -> {
-                StructurePieceType.ContextlessType type = tag -> new SwordTowerStructure.TowerPiece(tag);
+                StructurePieceType.ContextlessType type = tag -> new SwordTowerStructure.ShrinePiece(tag);
                 return type;
             });
 
